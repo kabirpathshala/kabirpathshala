@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kabir Pathshala Games - Master Vocabulary the Fun Way!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="mainNav" class="main-nav hidden">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>📚 Kabir Pathshala</h1>
+                <span class="nav-subtitle">Vocabulary Games</span>
+            </div>
+            <div class="nav-links">
+                <button class="nav-link" data-page="home">🏠 Home</button>
+                <button class="nav-link" data-game="1">Game 1</button>
+                <button class="nav-link" data-game="2">Game 2</button>
+                <button class="nav-link" data-game="3">Game 3</button>
+                <button class="nav-link" data-game="4">Game 4</button>
+                <button class="nav-link" data-game="5">Game 5</button>
+                <button class="nav-link" data-game="6">Game 6</button>
+                <button class="nav-link" data-game="7">Game 7</button>
+                <button class="nav-link" data-game="8">Game 8</button>
+                <button class="nav-link" data-game="9">Game 9</button>
+                <button class="nav-link" data-game="10">Game 10</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home/Landing Page -->
+    <div id="homePage" class="page active">
+        <div class="home-container">
+            <div class="home-header">
+                <div class="header-decoration">
+                    <div class="floating-icon">📚</div>
+                    <div class="floating-icon">✨</div>
+                    <div class="floating-icon">🎯</div>
+                    <div class="floating-icon">🏆</div>
+                </div>
+                <h1 class="site-title">📚 Kabir Pathshala Games</h1>
+                <h2 class="site-subtitle">Master Vocabulary the Fun Way!</h2>
+                <p class="site-description">
+                    Challenge yourself with exciting word scramble games! 
+                    Unscramble English words, learn their Hindi meanings, and become a vocabulary champion!
+                </p>
+                <div class="stats-preview">
+                    <div class="stat-card">
+                        <div class="stat-number">200</div>
+                        <div class="stat-label">Total Words</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">10</div>
+                        <div class="stat-label">Fun Games</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Difficulty Levels</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="difficulty-sections">
+                <div class="difficulty-section beginner-section">
+                    <div class="difficulty-header">
+                        <div class="level-icon">🌱</div>
+                        <h3>Beginner Level</h3>
+                        <p>Perfect for starting your vocabulary journey with simple, everyday words</p>
+                    </div>
+                    <div class="game-buttons">
+                        <button class="game-btn beginner" data-game="1">
+                            <span class="game-number">1</span>
+                            <span class="game-info">
+                                <strong>Basic Words</strong>
+                                <small>Family, nature & daily life</small>
+                            </span>
+                            <span class="game-arrow">→</span>
+                        </button>
+                        <button class="game-btn beginner" data-game="2">
+                            <span class="game-number">2</span>
+                            <span class="game-info">
+                                <strong>Action Words</strong>
+                                <small>Verbs & activities</small>
+                            </span>
+                            <span class="game-arrow">→</span>
+                        </button>
+                        <button class="game-btn beginner" data-game="3">
+                            <span class="game-number">3</span>
+                            <span class="game-info">
+                                <strong>Descriptive Words</strong>
+                                <small>Adjectives & emotions</small>
+                            </span>
+                            <span class="game-arrow">→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="difficulty-section intermediate-section">
+                    <div class="difficulty-header">
+                        <div class="level-icon">🚀</div>
+                        <h3>Intermediate Level</h3>
+                        <p>Ready for more challenging vocabulary and complex concepts</p>
+                    </div>
+                    <div class="game-buttons">
+                        <button class="game-btn intermediate" data-game="4">
+                            <span class="game-number">4</span>
+                            <span class="game-info">
+                                <strong>Character Traits</strong>
+                                <small>Personal qualities & values</small>
+                            </span>
+                            <span class="game-arrow">→</span>
+                        </button>
+                        <button class="game-btn intermediate" data-game="5">
+                            <span class="game-number">5</span>
+                            <span class="game-info">
+                                <strong>Mental States</strong>
+                                <small>Psychology & mindfulness</small>
+                            </span>
+                            <span class="game-arrow">→</span>
+                        </button>
+                        <button class="game-btn intermediate" data-game="6">
+                            <span class="game-number">6</span>
+                            <span class="game-info">
+                                <strong>Process Words</strong>
+                                <small>Systems & methods</small>
+                            </span>
+                            <span class="game-arrow">→</span>
+                        </button>
+                        <button class="game-btn intermediate" data-game="7">
+                            <span class="game-number">7</span>
+                            <span class="game-info">
+                                <strong>Academic Terms</strong>
+                                <small>Scientific & technical</small>
+                            </span>
+                            <span class="game-arrow">→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="difficulty-section advanced-section">
+                    <div class="difficulty-header">
+                        <div class="level-icon">🏆</div>
+                        <h3>Advanced Level</h3>
+                        <p>Ultimate challenge for vocabulary masters and experts!</p>
+                    </div>
+                    <div class="game-buttons">
+                        <button class="game-btn advanced" data-game="8">
+                            <span class="game-number">8</span>
+                            <span class="game-info">
+                                <strong>Complex Terms</strong>
+                                <small>Professional vocabulary</small>
+                            </span>
+                            <span class="game-arrow">→</span>
+                        </button>
+                        <button class="game-btn advanced" data-game="9">
+                            <span class="game-number">9</span>
+                            <span class="game-info">
+                                <strong>Philosophy</strong>
+                                <small>Abstract concepts</small>
+                            </span>
+                            <span class="game-arrow">→</span>
+                        </button>
+                        <button class="game-btn advanced" data-game="10">
+                            <span class="game-number">10</span>
+                            <span class="game-info">
+                                <strong>Master Challenge</strong>
+                                <small>Ultimate vocabulary test</small>
+                            </span>
+                            <span class="game-arrow">→</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="home-footer">
+                <p>✨ Each game contains 20 carefully selected words with Hindi meanings</p>
+                <p>🎯 Score 150+ points to earn your Vocabulary Star badge!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Page Template -->
+    <div id="gamePage" class="page">
+        <div class="game-container">
+            <!-- Game Welcome Section -->
+            <div id="gameWelcome" class="game-welcome">
+                <div class="welcome-content">
+                    <div class="welcome-animation">
+                        <div class="greeting-emoji">👋</div>
+                    </div>
+                    <h1 id="gameTitle">Hello! Ready for Game 1?</h1>
+                    <h2 id="gameLevel" class="level-badge">Level: Beginner</h2>
+                    
+                    <div class="instructions-card">
+                        <h3>📝 How to Play:</h3>
+                        <div class="instruction-grid">
+                            <div class="instruction-item">
+                                <span class="instruction-icon">①</span>
+                                <span class="instruction-text">Unscramble 20 English words</span>
+                            </div>
+                            <div class="instruction-item">
+                                <span class="instruction-icon">②</span>
+                                <span class="instruction-text">Type the correct spelling and press Enter or Submit</span>
+                            </div>
+                            <div class="instruction-item">
+                                <span class="instruction-icon">③</span>
+                                <span class="instruction-text">Get 10 points for each correct answer</span>
+                            </div>
+                            <div class="instruction-item">
+                                <span class="instruction-icon">④</span>
+                                <span class="instruction-text">Use Hint button for first letter (costs 2 points)</span>
+                            </div>
+                            <div class="instruction-item">
+                                <span class="instruction-icon">⑤</span>
+                                <span class="instruction-text">Score ≥150 points to unlock ⭐ Vocabulary Star ⭐ badge!</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button id="startGameBtn" class="btn btn--primary btn--lg start-game-btn">
+                        🚀 Start Game
+                        <span class="btn-shine"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Game Play Section -->
+            <div id="gamePlay" class="game-play hidden">
+                <div class="game-header">
+                    <div class="game-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">📝</span>
+                            <span class="stat-label">Word</span>
+                            <span id="currentWord" class="stat-value">1</span>
+                            <span class="stat-total">/ 20</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🎯</span>
+                            <span class="stat-label">Score</span>
+                            <span id="gameScore" class="stat-value">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">⏱️</span>
+                            <span class="stat-label">Time</span>
+                            <span id="gameTimer" class="stat-value">00:00</span>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div id="progressFill" class="progress-fill"></div>
+                            <div class="progress-text">
+                                <span id="progressPercent">0%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-content">
+                    <div class="word-display">
+                        <h2>🔤 Unscramble this word:</h2>
+                        <div id="scrambledWord" class="scrambled-word">
+                            <div class="word-letters"></div>
+                        </div>
+                    </div>
+
+                    <div class="answer-section">
+                        <div class="input-container">
+                            <input type="text" id="answerInput" class="answer-input" placeholder="Type your answer here..." maxlength="30">
+                            <div class="input-decoration"></div>
+                        </div>
+                        <div class="game-buttons">
+                            <button id="hintBtn" class="btn btn--secondary game-btn-action">
+                                💡 Hint
+                                <span class="btn-tooltip">First letter (-2 points)</span>
+                            </button>
+                            <button id="submitBtn" class="btn btn--primary game-btn-action">
+                                ✅ Submit
+                                <span class="btn-tooltip">Check answer</span>
+                            </button>
+                            <button id="skipBtn" class="btn btn--outline game-btn-action">
+                                ⏭️ Skip
+                                <span class="btn-tooltip">Skip this word</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="feedback" class="feedback hidden"></div>
+                    <div id="hintText" class="hint-display hidden"></div>
+                </div>
+            </div>
+
+            <!-- Game Results Section -->
+            <div id="gameResults" class="game-results hidden">
+                <div class="results-content">
+                    <div class="results-header">
+                        <h1 id="resultsTitle">🎉 Game Complete!</h1>
+                        <div id="championBadge" class="champion-badge hidden">
+                            <span class="badge-sparkle">✨</span>
+                            <span class="badge-icon">🏆</span>
+                            <span class="badge-text">⭐ Vocabulary Star ⭐</span>
+                            <span class="badge-sparkle">✨</span>
+                        </div>
+                    </div>
+
+                    <div class="score-summary">
+                        <div class="final-score">
+                            <span class="score-label">Final Score</span>
+                            <div class="score-display">
+                                <span id="finalScore" class="score-number">0</span>
+                                <span class="score-total">/ 200</span>
+                            </div>
+                        </div>
+                        <div class="score-details">
+                            <div id="scorePercentage" class="score-percentage">0%</div>
+                            <div class="score-breakdown">
+                                <span id="correctCount">0</span> correct answers
+                            </div>
+                        </div>
+                        <div id="performanceMessage" class="performance-msg"></div>
+                    </div>
+
+                    <div class="words-review">
+                        <h3>📚 Words & Meanings</h3>
+                        <div id="wordsGrid" class="words-grid">
+                            <!-- Words will be populated here -->
+                        </div>
+                    </div>
+
+                    <div class="results-actions">
+                        <button id="playAgainBtn" class="btn btn--primary">🔄 Play Again</button>
+                        <button id="nextGameBtn" class="btn btn--secondary">➡️ Next Game</button>
+                        <button id="homeBtn" class="btn btn--outline">🏠 Home</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
