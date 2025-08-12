@@ -94,7 +94,7 @@ const gameData = {
       {english: "HONESTY", scrambled: "HETOSNY", hindi: "ईमानदारी"},
       {english: "RESPECT", scrambled: "ERETSPC", hindi: "सम्मान"},
       {english: "TRUST", scrambled: "TSRTU", hindi: "विश्वास"},
-      {english: "LOYALTY", scrambled: "YLOYAL", hindi: "वफादारी"},
+      {english: "LOYALTY", scrambled: "YLTOAYL", hindi: "वफादारी"},
       {english: "FRIENDSHIP", scrambled: "FSRENHIPDI", hindi: "दोस्ती"},
       {english: "COOPERATION", scrambled: "CEPOROOTIAN", hindi: "सहयोग"},
       {english: "TEAMWORK", scrambled: "TWROEKMA", hindi: "टीम वर्क"},
